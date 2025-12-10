@@ -14,6 +14,7 @@ import trolly from "../assets/trolly.png";
 import login from "../assets/login.png";
 import one from "../assets/one.png";
 import two from "../assets/two.png";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
@@ -46,9 +47,9 @@ const Header = () => {
           9826352321
         </span>
 
-        <a className="navbar-brand mx-auto py-3" href="/">
+        <Link className="navbar-brand mx-auto py-3" to="/">
           <img src={logo} alt="logo" width="150px" />
-        </a>
+        </Link>
 
         <span style={{ minWidth: "150px" }}></span>
       </div>
@@ -60,22 +61,22 @@ const Header = () => {
 
           <ul className="nav-links">
             <li>
-              <a href="/">Home</a>
+              <Link to="/">Home</Link>
             </li>
             <li>
-              <a href="/find-doctor">Find Doctors</a>
+              <Link to="/find-doctor">Find Doctors</Link>
             </li>
             <li>
-              <a href="/ingredient-details-page">Lab Tests</a>
+              <Link to="/ingredient-details-page">Lab Tests</Link>
             </li>
             <li>
-              <a href="/shop">Shop</a>
+              <Link to="/shop">Shop</Link>
             </li>
             <li>
-              <a href="/forum">Forum</a>
+              <Link to="/forum">Forum</Link>
             </li>
             <li>
-              <a href="/about">About Us</a>
+              <Link to="/about">About Us</Link>
             </li>
           </ul>
 
@@ -133,9 +134,9 @@ const Header = () => {
           onClick={() => setOpen(!open)}
         />
 
-        <a href="/">
+        <Link to="/">
           <img src={logo} alt="logo" width="120" />
-        </a>
+        </Link>
 
         <ul className="list-unstyled d-flex gap-3 pt-2 align-items-center ">
           <li>
@@ -153,52 +154,52 @@ const Header = () => {
         {open && (
           <ul className="list-unstyled mobile-menu position-absolute top-100 start-0 w-100 bg-white shadow p-4 d-flex flex-column gap-3">
             <li>
-              <a
-                href="/"
+              <Link
+                to="/"
                 className="text-decoration-none text-green fw-semibold"
               >
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="/find-doctor"
+              <Link
+                to="/find-doctor"
                 className="text-decoration-none text-green fw-semibold"
               >
                 Find Doctors
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="/ingredient-details-page"
+              <Link
+                to="/ingredient-details-page"
                 className="text-decoration-none text-green fw-semibold"
               >
                 Lab Tests
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="/shop"
+              <Link
+                to="/shop"
                 className="active text-decoration-none text-green fw-semibold"
               >
                 Shop
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="/forum"
+              <Link
+                to="/forum"
                 className="text-decoration-none text-green fw-semibold"
               >
                 Forum
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="/about"
+              <Link
+                to="/about"
                 className="text-decoration-none text-green fw-semibold"
               >
                 About Us
-              </a>
+              </Link>
             </li>
           </ul>
         )}
