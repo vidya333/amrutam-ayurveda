@@ -1,0 +1,123 @@
+.section-title {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 22px;
+  color: #263238;
+}
+
+.cards-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center; /* Center cards on all screens */
+}
+
+.product-card {
+  width: 100%;
+  max-width: 330px; /* Max width for larger screens */
+  background: white;
+  border-radius: 16px;
+  padding-bottom: 20px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-img {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  border-radius: 16px 16px 0 0;
+  object-fit: cover;
+}
+
+.product-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #444;
+}
+
+.price {
+  font-size: 15px;
+  color: #000;
+  margin-top: -5px;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.stars {
+  color: #ffa726;
+  font-size: 16px;
+}
+
+.reviews {
+  color: #777;
+  font-size: 14px;
+}
+
+/* The green add button */
+.add-btn {
+  width: 38px;
+  height: 38px;
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  bottom: 11px;
+  right: 11px;
+  cursor: pointer;
+}
+
+/* NEXT BUTTON */
+.next-btn {
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container adjustments */
+.summer-container {
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Media Queries */
+@media (max-width: 992px) {
+  .product-card {
+    max-width: 45%; /* Two per row */
+  }
+  .next-btn {
+    display: none; /* Hide arrow on small screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    max-width: 100%; /* Single per row */
+  }
+
+  .next-btn {
+    display: none; /* Hide arrow on small screens */
+  }
+}

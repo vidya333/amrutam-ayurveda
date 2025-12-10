@@ -1,0 +1,70 @@
+/* brand tokens */
+.bg-green { background-color: #3a633a !important; }
+.bg-cream { background-color: #fff7e3 !important; }
+.bg-peach { background-color: #fdead2 !important; }
+.text-green { color: #3a633a !important; }
+.text-gray { color: #7c7e7c !important; }
+.border-green { border: 2px solid #3a633a !important; }
+
+/* utility */
+.rounded-16 { border-radius: 16px; }
+
+.banner1{
+    padding: 100px 15px; 
+    background-image: url(../assets/banner1.png);
+    width: 100%;
+    min-height: 700px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* card specifics */
+.doctor-avatar {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(58,99,58,0.08);
+}
+
+/* badges */
+.badge.bg-peach {
+  background-color: #fdead2;
+  color: #3a633a;
+  border-radius: 10px;
+  padding: 6px 8px;
+  font-weight: 600;
+}
+
+/* small screens adjustments */
+@media (max-width: 767px) {
+  .doctor-avatar {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* subtle hover */
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.18s ease;
+}
+
+/* override bootstrap outline for our green button */
+.btn.bg-green {
+  background-color: #3a633a;
+  border-color: #3a633a;
+}
+
+.btn.bg-green:focus, .btn.bg-green:hover {
+  background-color: #2f5a2f;
+  border-color: #2f5a2f;
+}
+
+/* make the filter panel sticky on wider screens */
+@media (min-width: 992px) {
+  .col-lg-4 > .p-4 {
+    position: sticky;
+    top: 100px;
+  }
+}

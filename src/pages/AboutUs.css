@@ -1,0 +1,35 @@
+.bg-gray { background-color: #383737; }
+.bg-green { background-color: #3a633a; }
+.bg-cream { background-color: #fff7e3; }
+.bg-peach { background-color: #fdead2; }
+
+.text-green { color: #3a633a; }
+.text-gray { color: #7c7e7c; }
+
+.rounded { border-radius: 16px; }
+.border-green { border: solid 2px #3a633a; }
+
+.about-banner{
+   padding: 30px 15px; 
+    background-image: url(../assets/store.png);
+    width: 100%;
+    min-height: 200px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* Cards */
+.about-card {
+  background: white;
+  border-radius: 16px;
+}
+
+/* Value Boxes */
+.value-box {
+  border-radius: 16px;
+}
+
+/* For improved responsiveness */
+img {
+  object-fit: cover;
+}

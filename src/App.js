@@ -1,24 +1,32 @@
-import logo from './logo.svg';
 import './App.css';
+import { Routes, Route } from 'react-router-dom';
+import Home from './pages/Home';
+import SummerCollection from './components/SummerCollection';
+import ProductDetails from './pages/ProductDetails';
+import IngredientPage from './pages/IngredientPage';
+import IngredientDetails from './pages/IngredientDetails';
+import Shop from './pages/Shop';
+import Forum from './pages/Forum';
+import AboutUs from './pages/AboutUs';
+import FindDoctors from './pages/FindDoctors';
+import DetailsPage from './pages/DetailsPage';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+     <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/shop" element={<Shop />} />
+      <Route path="/forum" element={<Forum />} />
+      <Route path="/about" element={<AboutUs />} />
+      <Route path="/details" element={<DetailsPage />} />
+      <Route path="/find-doctor" element={<FindDoctors />} />
+      <Route path="/" element={<SummerCollection />} />
+      <Route path="/product/:id" element={<ProductDetails />} />
+      <Route path="/ingredient/:name" element={<IngredientPage />} />
+      <Route path="/ingredient-details-page" element={<IngredientDetails />} />
+
+    </Routes>
   );
 }
 

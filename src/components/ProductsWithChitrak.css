@@ -1,0 +1,78 @@
+/* Outer Container */
+.chitrak-container {
+  padding: 1rem;
+}
+
+/* White Wrapper Box */
+.chitrak-wrapper {
+  padding: 16px;
+}
+
+/* Title */
+.chitrak-title {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+/* Responsive Grid (2 columns mobile → 3 desktop) */
+.chitrak-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .chitrak-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+/* Card */
+.chitrak-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #f1f1f1;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Square-ish fixed-ratio image */
+.chitrak-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-bottom: 1px solid #efefef;
+}
+
+/* Text */
+.chitrak-info {
+  padding: 8px;
+}
+
+.chitrak-name {
+  font-size: 0.8rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.chitrak-price {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* Add Button */
+.chitrak-addbtn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

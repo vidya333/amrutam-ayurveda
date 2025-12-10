@@ -1,0 +1,247 @@
+/* ========================= */
+/*      MAIN CONTAINER       */
+/* ========================= */
+.download-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 80px;
+  background: #fdf7e6;
+  align-items: flex-start;
+  position: relative;
+  border: #a5a7a35b solid 1px;
+}
+
+/* ========================= */
+/*       LEFT SECTION        */
+/* ========================= */
+.left-section {
+  width: 50%;
+}
+
+.download-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #57752f;
+  margin-bottom: 18px;
+}
+
+.download-subtitle {
+  width: 85%;
+  font-size: 16px;
+  line-height: 24px;
+  padding: 12px;
+  margin-bottom: 30px;
+  color: #1f2d25;
+}
+
+/* ========================= */
+/*       FEATURE GRID        */
+/* ========================= */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 240px);
+  gap: 16px;
+  margin-bottom: 35px;
+}
+
+.feature-card {
+  border-radius: 12px;
+  border: 1px solid #e1e6e3;
+  padding: 6px;
+  font-size: 14px;
+  color: #1f2d25;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ========================= */
+/*       STORE BUTTONS       */
+/* ========================= */
+.download-buttons {
+  display: flex;
+  gap: 18px;
+}
+
+.store-btn {
+  width: 460px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/*       RIGHT SECTION       */
+/* ========================= */
+.right-section {
+  width: 45%;
+  position: relative;
+  height: 460px;
+}
+
+/* Graph Card */
+.graph-card {
+  width: 230px;
+  position: absolute;
+  top: 100px;
+  left: 0;
+  z-index: 5;
+}
+
+/* Phone Image */
+.phone-img {
+  width: 300px;
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  z-index: 10;
+}
+
+/* Download Box */
+.download-box {
+  width: 190px;
+  border-radius: 14px;
+  text-align: center;
+  position: absolute;
+  bottom: -40px;
+  right: 190px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  z-index: 11;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.download-count {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3e422f;
+}
+
+/* Decorative Arrows */
+.right-section .arrow {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  z-index: 2;
+}
+
+.right-section .arrow-right {
+  top: 0;
+  right: 200px;
+  transform: rotate(-10deg);
+}
+
+.right-section .arrow-left {
+  bottom: 0;
+  right: 70px;
+  transform: scaleY(-1) rotate(60deg);
+}
+
+/* ========================= */
+/*   RESPONSIVE STYLES       */
+/* ========================= */
+@media (max-width: 1024px) {
+  /* Container */
+  .download-container {
+    flex-direction: column;
+    padding: 40px 30px;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Left section */
+  .left-section {
+    width: 100%;
+  }
+
+  .download-subtitle {
+    width: 100%;
+    padding: 0;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+  }
+
+  .store-btn {
+    width: 260px;
+  }
+
+  /* Right section */
+  .right-section {
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+
+  .phone-img {
+    width: 70%;
+    position: relative;
+    top: 0;
+    right: 0;
+    margin: 10px 0;
+    z-index: 10;
+  }
+
+  .graph-card {
+    width: 60%;
+    position: relative;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 10px 0;
+  }
+
+  .download-box {
+    width: 50%;
+    position: relative;
+    bottom: 0;
+    right: 0;
+    margin: 10px 0;
+  }
+
+  .right-section .arrow-right,
+  .right-section .arrow-left {
+    position: relative;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    margin: 10px auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .store-btn {
+    width: 200px;
+  }
+
+  .phone-img {
+    width: 80%;
+  }
+
+  .graph-card {
+    width: 70%;
+  }
+
+  .download-box {
+    width: 65%;
+  }
+
+  .right-section .arrow img {
+    width: 40px;
+  }
+}

@@ -1,0 +1,58 @@
+.testimonial-section {
+  background: #f8f9f4;
+  border-radius: 20px;
+}
+
+.testimonial-card {
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7a9e57;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  color: #505e47;
+  line-height: 1.6;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  color: #2f3d2e;
+  margin-top: 8px;
+}
+
+.custom-nav {
+  width: 30px;
+}
+
+.custom-icon {
+  filter: invert(100%); 
+}
+
+
+/* Testimonial Card */
+.testimonial-card {
+  max-width: 700px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7a9e57;
+}

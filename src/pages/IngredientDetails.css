@@ -1,0 +1,27 @@
+/* Section container */
+.prakriti-section {
+  margin-top: 1.5rem;
+}
+
+.prakriti-title {
+  font-weight: 600;
+}
+
+/* Always 3 items per row */
+.prakriti-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1rem;
+  justify-items: center; /* keeps images centered */
+}
+
+.prakriti-item {
+  text-align: center;
+}
+
+.prakriti-item img {
+  width: 130px;
+  max-width: 100%;
+  height: auto;
+}

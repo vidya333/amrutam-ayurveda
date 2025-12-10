@@ -1,0 +1,119 @@
+/* Overall footer styling */
+.footer {
+  background-color: #dae3db;
+  color: #1f3921;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Container layout */
+.footer-container {
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+}
+
+/* Each column */
+.footer-section {
+  flex: 1 1 auto;
+}
+
+.footer-section h3 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer-section p,
+.footer-section li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Social links (circular icons) */
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.social-links a {
+  width: 36px;
+  height: 36px;
+  background-color: #1f3921;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background-color: #355c3a;
+}
+
+/* Newsletter */
+.newsletter-form {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  margin-top: 20px;
+  background-color: #dae3db !important;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 10px 21px;
+  border: 1px solid #1f3921;
+  border-radius: 50px 0 0 50px;
+  outline: none;
+  background-color: #dae3db !important;
+}
+
+.newsletter-form button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 0 50px 50px 0;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+  background-color: #333;
+}
+
+/* ---------- Responsive (Mobile) ---------- */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    border-radius: 50px;
+  }
+
+  .newsletter-form button {
+    margin-top: 10px;
+  }
+}
